@@ -13,7 +13,7 @@ Hi, I'm Jose Morales! 👋
 
 <table>
   <tr>
-    <td align="center"><img src="https://github.com/I-am-vishalmaurya/I-am-vishalmaurya/blob/main/cropped_image.png" alt="Workspace" width="320" /></td>
+    <td align="center"><img src="images/workspace.png" alt="Workspace" width="320" /></td>
     <td align="center"><img src="https://i.pinimg.com/736x/8d/0b/e6/8d0be610c558fb1d0bdd65f3c63315ff.jpg" alt="Favorite characters" width="320" /></td>
   </tr>
 </table>
