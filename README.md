@@ -11,16 +11,14 @@ Hi, I'm Jose Morales! 👋
   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Software+Engineer;Full-stack+developer;Python+%26+TypeScript;Next.js+%26+React;Based+in+Colombia&center=true&width=400&height=45"></a>
 </p>
 
+## My data
+
 <table>
   <tr>
-    <td align="center"><img src="images/workspace.png" alt="Workspace" width="320" /></td>
-    <td align="center"><img src="https://i.pinimg.com/736x/8d/0b/e6/8d0be610c558fb1d0bdd65f3c63315ff.jpg" alt="Favorite characters" width="320" /></td>
-  </tr>
-</table>
-
-<hr>
-
-## My data
+    <td width="40%" valign="top" align="center">
+      <img src="https://i.pinimg.com/736x/8d/0b/e6/8d0be610c558fb1d0bdd65f3c63315ff.jpg" alt="Favorite character" width="320" />
+    </td>
+    <td width="60%" valign="top">
 
 ```
 JoseMorales44@github
@@ -32,6 +30,11 @@ JoseMorales44@github
 📫 Email: zjmoralesdev@gmail.com
 🔗 LinkedIn: https://www.linkedin.com/in/jose-morales1/
 ```
+
+</td>
+  </tr>
+</table>
+
 <hr>
 
 ## 🛠️ My Favorite Tools
