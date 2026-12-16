@@ -1,4 +1,4 @@
-<img width="1078" height="599" alt="image" src="https://github.com/user-attachments/assets/35673a4d-74d0-423d-b6d5-a21436f29ba9" /><h1 align="center">
+<h1 align="center">
 Hi, I'm Jose Morales! 👋
 </h1>
 
