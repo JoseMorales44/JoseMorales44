@@ -11,10 +11,8 @@ Hi, I'm Jose Morales! 👋
   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Software+Engineer;Full-stack+developer;Python+%26+TypeScript;Next.js+%26+React;Based+in+Colombia&center=true&width=400&height=45"></a>
 </p>
 
-## My data
-
 <img align="left" src="https://i.pinimg.com/736x/8d/0b/e6/8d0be610c558fb1d0bdd65f3c63315ff.jpg" alt="Favorite character" width="280" />
-<hr>
+
 
 ```
 JoseMorales44@github
