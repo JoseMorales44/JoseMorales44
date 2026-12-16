@@ -23,6 +23,8 @@ zjmoralesdev@gmail.com
 🌱 Always learning and building new things
 👋 Let's build something together
 ```
+<br clear="all"/>
+
 <hr>
 
 ## 🛠️ My Favorite Tools
