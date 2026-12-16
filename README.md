@@ -1,4 +1,4 @@
-<h1 align="center">
+<img width="1078" height="599" alt="image" src="https://github.com/user-attachments/assets/35673a4d-74d0-423d-b6d5-a21436f29ba9" /><h1 align="center">
 Hi, I'm Jose Morales! 👋
 </h1>
 
@@ -15,18 +15,11 @@ Hi, I'm Jose Morales! 👋
 
 
 ```
-JoseMorales44@github
+zjmoralesdev@gmail.com
 -------------------------
 💻 Software Engineer and Full-stack developer
 🎓 Studied at Universidad, Colombia
 📍 Based in Colombia
-🛠️ Languages: Python, TypeScript
-🧩 Backend: Laravel
-⚛️ Frontend: Next.js, React
-🎨 Styling: Tailwind CSS
-🗄️ Databases: PostgreSQL, MongoDB
-📫 Email: zjmoralesdev@gmail.com
-🔗 LinkedIn: https://www.linkedin.com/in/jose-morales1/
 🌱 Always learning and building new things
 👋 Let's build something together
 ```
